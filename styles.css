@@ -1,0 +1,155 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(to bottom, #4f00d0, #009cde, #00d4d9);
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav li {
+    margin: 0 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.actions button {
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.actions .signup {
+    background-color: #8a2be2;
+    color: white;
+    margin-right: 10px;
+}
+
+.actions .login {
+    background-color: white;
+    color: black;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: calc(100% - 100px); /* Adjust based on header height */
+    padding: 0 20px;
+    position: relative;
+}
+
+.hero-content h1 {
+    font-size: 72px;
+    margin: 0;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin: 20px 0;
+}
+
+.hero-buttons button {
+    border: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+.hero-buttons .start-designing {
+    background-color: white;
+    color: black;
+}
+
+.hero-buttons .explore-launches {
+    background-color: rgba(0, 0, 0, 0.3);
+    color: white;
+    border: 1px solid white;
+}
+
+.hero-graphics {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 0 50px;
+}
+
+.graphic-item {
+    width: 50px;
+    height: 50px;
+}
+
+.item-t {
+    background-color: #add8e6;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    color: black;
+    font-weight: bold;
+}
+
+.item-grad-cap {
+    width: 60px;
+    height: 40px;
+    background: purple;
+    position: relative;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.item-grad-cap::before {
+    content: '';
+    position: absolute;
+    width: 80px;
+    height: 10px;
+    background: purple;
+    top: -15px;
+    left: -10px;
+    border-radius: 2px;
+}
+
+.item-grad-cap::after {
+    content: '';
+    position: absolute;
+    width: 10px;
+    height: 20px;
+    background: gold;
+    top: -15px;
+    right: 5px;
+    transform: rotate(45deg);
+}
